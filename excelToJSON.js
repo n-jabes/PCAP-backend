@@ -1,5 +1,9 @@
 import xlsx from 'xlsx';
 import { writeFileSync } from 'fs';
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 /**
  * Convert an Excel spreadsheet to a JavaScript file containing an array of objects.
